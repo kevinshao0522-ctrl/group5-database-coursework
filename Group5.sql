@@ -2,6 +2,7 @@
 -- Run in the coursework database selected in your MySQL session.
 -- D.1  Schema, sample data and table contents
 SET NAMES utf8mb4;
+-- Drop   Dong Bochen   MMU ID 21909415
 DROP TABLE IF EXISTS DeliveryLine;
 DROP TABLE IF EXISTS Delivery;
 DROP TABLE IF EXISTS OrderLine;
@@ -15,6 +16,7 @@ DROP TABLE IF EXISTS BoatClassSize;
 DROP TABLE IF EXISTS Customer;
 DROP TABLE IF EXISTS ManufacturerSupplier;
 DROP TABLE IF EXISTS Dealer;
+-- Create   Shao Zhengqi   MMU ID 21909451
 CREATE TABLE Dealer (
     dealerID INT UNSIGNED PRIMARY KEY,
     dealerName VARCHAR(160) NOT NULL,
@@ -137,6 +139,7 @@ CREATE TABLE DeliveryLine (
     FOREIGN KEY (deliveryID, orderID) REFERENCES Delivery (deliveryID, orderID),
     FOREIGN KEY (orderID, partID) REFERENCES OrderLine (orderID, partID)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+-- Insert   He Yuze   MMU ID 21909444
 START TRANSACTION;
 INSERT INTO Dealer (dealerID, dealerName, dealerTel, dealerAddress, dealerPostcode,
         dealerEmail) VALUES
